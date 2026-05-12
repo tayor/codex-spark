@@ -1,0 +1,7 @@
+# Managed by scripts/codex-spark.sh
+model = "gpt-5.5"
+model_reasoning_effort = "high"
+
+[agents]
+max_threads = 6
+max_depth = 1
